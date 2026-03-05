@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 3</title>
+</head>
+<body>
+    <h2>JSON Object Output</h2>
+    <p id="result"></p>
+    <script>
+        //Creating JSON Object
+        let student={
+            "name":"Shruti Chavan",
+            "age":19,
+            "course":"Computer Engineering",
+            "marks":{
+                "html":87,
+                "css":92,
+                "javascript":89
+            }
+        };
+
+        let output="Name: "+student.name+"<br>"+
+                    "Age: "+student.age+"<br>"+
+                    "Course: "+student.course+"<br>"+
+                    "HTML Marks: "+student.marks.html+"<br>"+
+                    "CSS Marks: "+student.marks.css+"<br>"+
+                    "Javascript Marks: "+student.marks.javascript+"<br>";
+        document.getElementById("result").innerHTML=output;
+
+
+    </script>
+</body>
+</html>
